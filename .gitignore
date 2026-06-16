@@ -1,0 +1,8 @@
+.DS_Store
+*.anki2
+*.anki21
+*.media
+*.media.db2
+__pycache__/
+.pytest_cache/
+.venv/

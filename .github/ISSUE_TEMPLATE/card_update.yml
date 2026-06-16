@@ -1,0 +1,37 @@
+name: Card update request
+description: Suggest a correction or improvement to an existing card.
+title: "Card update: "
+labels: ["card update"]
+body:
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: Which existing term should change?
+      placeholder: Kerning
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Tell us what makes the current card inaccurate, confusing, too broad, or hard to use.
+      placeholder: The cue could also point to tracking, so it does not reliably retrieve kerning.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_text
+    attributes:
+      label: Suggested replacement
+      description: Paste replacement text for the cue, explanation, AI phrase, contrast, or alias field.
+      placeholder: "Cue: The spacing problem between one specific pair of letters..."
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or example
+      description: Optional, but helpful. Link a design source, product example, or explain where the term is used.
+      placeholder: "Example: typography critiques usually reserve kerning for pair-specific spacing."
+    validations:
+      required: false

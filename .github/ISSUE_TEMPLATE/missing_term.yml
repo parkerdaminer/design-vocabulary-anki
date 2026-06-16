@@ -1,0 +1,53 @@
+name: Missing term request
+description: Suggest a useful design term that is not in the deck yet.
+title: "Missing term: "
+labels: ["missing term"]
+body:
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: What design term should be added?
+      placeholder: Intrinsic sizing
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Typography
+        - Color
+        - Iconography
+        - Layout
+        - Interaction
+        - Motion
+        - Accessibility
+        - Information Architecture
+        - Copywriting
+        - Tools
+        - Analysis
+        - Components
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should this be in the deck?
+      description: Explain how the term helps someone talk to AI more precisely about design.
+      placeholder: This helps when asking an AI to size UI based on content instead of fixed widths.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_card
+    attributes:
+      label: Suggested card
+      description: If you can, suggest a cue, explanation, AI phrase, and contrast.
+      placeholder: |
+        Cue:
+        Explanation:
+        AI Phrase:
+        Contrast:
+    validations:
+      required: false
